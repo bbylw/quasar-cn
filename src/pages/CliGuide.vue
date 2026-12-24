@@ -5,7 +5,7 @@ const configGroups = [
   {
     title: '构建配置',
     items: [
-      { key: 'build.target', desc: '构建目标浏览器', value: 'es2019' },
+      { key: 'build.target', desc: '构建目标浏览器', value: "{ browser: ['es2019'] }" },
       { key: 'build.vite.vueOptions', desc: 'Vite Vue 插件选项', value: '{}' },
       { key: 'build.analyze', desc: '包体积分析', value: 'false' },
     ],
@@ -122,11 +122,11 @@ const configGroups = [
               </div>
               <pre v-pre class="p-4 text-[12px] leading-relaxed"><code><span style="color:#71717a">$</span> quasar dev -m spa
 
-<span style="color:#27c93f">  Quasar v2.x</span>
+<span style="color:#27c93f">  Quasar v2.37.0</span>
 <span style="color:#27c93f">  Mode.....SPA</span>
 <span style="color:#27c93f">  Bundler..Vite</span>
 
-  <span style="color:#e8b04e">VITE</span> v8.x  ready in <span style="color:#19a7a7">1.2s</span>
+  <span style="color:#e8b04e">VITE</span> v8.4  ready in <span style="color:#19a7a7">1.2s</span>
 
   <span style="color:#27c93f">➜</span>  Local:   <span style="color:#19a7a7">http://localhost:9000/</span>
   <span style="color:#27c93f">➜</span>  Network: <span style="color:#19a7a7">http://192.168.1.5:9000/</span>
