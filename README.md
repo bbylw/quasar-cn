@@ -2,15 +2,22 @@
 
 # Quasar Framework
 
-> 以创纪录的速度构建高性能的 Vue.js 用户界面：响应式单页应用（SPA）、服务端渲染应用（SSR）、静态站点生成应用（SSG）、渐进式 Web 应用（PWA）、浏览器扩展、混合移动应用以及 Electron 桌面应用。如果你愿意，这一切都可以使用同一套代码库完成！
+> 企业级就绪、AI 就绪的跨平台 Vue.js 框架：以高性能和无障碍体验构建响应式单页应用（SPA）、服务端渲染应用（SSR）、静态站点生成应用（SSG）、渐进式 Web 应用（PWA）、浏览器扩展、混合移动应用以及 Electron 桌面应用。所有目标共享同一套代码库，并附带可供 AI 编程助手离线读取的文档与 API。
 
-<img src="https://img.shields.io/npm/v/quasar?label=quasar"> <img src="https://img.shields.io/npm/v/%40quasar/app-vite?label=@quasar/app-vite"> <img src="https://img.shields.io/npm/v/%40quasar/extras.svg?label=@quasar/extras"> <img src="https://img.shields.io/npm/v/%40quasar/vite-plugin.svg?label=@quasar/vite-plugin"> <img src="https://img.shields.io/npm/v/%40quasar/cli?label=@quasar/cli"> <img src="https://img.shields.io/npm/v/%40quasar/icongenie.svg?label=@quasar/icongenie">
+<img src="https://img.shields.io/npm/v/quasar?label=quasar"> <img src="https://img.shields.io/npm/v/%40quasar/app-vite?label=@quasar/app-vite"> <img src="https://img.shields.io/npm/v/%40quasar/extras.svg?label=@quasar/extras"> <img src="https://img.shields.io/npm/v/%40quasar/vite-plugin.svg?label=@quasar/vite-plugin"> <img src="https://img.shields.io/npm/v/%40quasar/cli?label=@quasar/cli"> <img src="https://img.shields.io/npm/v/%40quasar/icongenie.svg?label=@quasar/icongenie"> <img src="https://img.shields.io/npm/v/create-quasar?label=create-quasar"> <img src="https://img.shields.io/npm/v/%40quasar/mcp?label=@quasar/mcp">
 
 [![Join the chat at https://chat.quasar.dev](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://chat.quasar.dev)
 <a href="https://forum.quasar.dev" target="_blank"><img src="https://img.shields.io/badge/community-forum-brightgreen.svg"></a>
 [![https://good-labs.github.io/greater-good-affirmation/assets/images/badge.svg](https://good-labs.github.io/greater-good-affirmation/assets/images/badge.svg)](https://good-labs.github.io/greater-good-affirmation)
 
-[![Build types](https://github.com/quasarframework/quasar/actions/workflows/build-types.yml/badge.svg)](https://github.com/quasarframework/quasar/actions/workflows/build-types.yml)
+[![ui tests](https://github.com/quasarframework/quasar/actions/workflows/ui-tests.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/ui-tests.yml)
+[![ui types](https://github.com/quasarframework/quasar/actions/workflows/ui-types.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/ui-types.yml)
+[![app-vite tests](https://github.com/quasarframework/quasar/actions/workflows/app-vite-tests.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/app-vite-tests.yml)
+[![cli tests](https://github.com/quasarframework/quasar/actions/workflows/cli-tests.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/cli-tests.yml)
+[![create-quasar tests](https://github.com/quasarframework/quasar/actions/workflows/create-quasar-tests.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/create-quasar-tests.yml)
+[![vite-plugin tests](https://github.com/quasarframework/quasar/actions/workflows/vite-plugin-tests.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/vite-plugin-tests.yml)
+[![utils tests](https://github.com/quasarframework/quasar/actions/workflows/utils-tests.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/utils-tests.yml)
+[![docs tests](https://github.com/quasarframework/quasar/actions/workflows/docs-tests.yml/badge.svg?branch=dev)](https://github.com/quasarframework/quasar/actions/workflows/docs-tests.yml)
 
 欢迎向 https://github.com/quasarframework/quasar-awesome 提交 PR，分享你的网站、应用、Quasar 教程、视频等内容。谢谢！
 

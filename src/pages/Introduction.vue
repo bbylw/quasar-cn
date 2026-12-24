@@ -7,8 +7,8 @@ const advantages = [
   { num: '05', title: '主题深度定制', desc: 'Sass 变量系统 + CSS 变量运行时切换。品牌色、间距、圆角、字号——一切可控。' },
   { num: '06', title: '内置 i18n', desc: '40+ 语言包开箱即用，日期、数字、货币自动本地化。RTL 布局无需额外开发。' },
   { num: '07', title: '响应式优先', desc: 'Flex Grid 系统和响应式断点从小屏到大屏一致适配。QResponsive 和 QResizeObserver 精确控制。' },
-  { num: '08', title: '活跃的社区', desc: '45K+ GitHub Star，Discord 数万开发者，丰富的社区组件和 App Extensions 生态。' },
-  { num: '09', title: '企业级就绪', desc: '长期支持版本、严格的安全策略、详尽的迁移指南。被全球数千家企业用于生产环境。' },
+  { num: '08', title: '活跃的社区', desc: '27K+ GitHub Star，Discord 数万开发者，丰富的社区组件和 App Extensions 生态。' },
+  { num: '09', title: '企业级与 AI 就绪', desc: '长期支持版本、严格的安全策略与无障碍支持。通过 @quasar/mcp 将与你项目版本完全一致的文档和组件 API 离线提供给 AI 编程助手。' },
 ]
 
 const philosophy = [
@@ -44,7 +44,7 @@ const philosophy = [
               </div>
               <div>
                 <div class="eyebrow mb-1">当前版本</div>
-                <div class="text-sm text-[#d4d4d8]">v2 (Vue 3)</div>
+                <div class="text-sm text-[#d4d4d8]">v2.37.0 (Vue 3)</div>
               </div>
               <div>
                 <div class="eyebrow mb-1">许可证</div>
