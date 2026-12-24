@@ -1,0 +1,31 @@
+name: Sync lockfile
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sync-lockfile.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - run: npm install --package-lock-only --registry=https://registry.npmjs.org
+
+      - name: Commit lockfile
+        run: |
+          git config user.name "free"
+          git config user.email "bbylw521@gmail.com"
+          git add package-lock.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync package-lock.json"
+            git push
+          fi
