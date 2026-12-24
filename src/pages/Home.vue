@@ -14,7 +14,7 @@ onMounted(() => {
 const features = [
   { title: '一套代码库', desc: '为 SPA、SSR、PWA、移动应用、桌面应用和浏览器扩展同时构建。无需重复劳动。', tag: 'cross_platform' },
   { title: '80+ 高质量组件', desc: '遵循 Material Design 规范，覆盖表单、导航、布局、数据展示全部场景。', tag: 'ui_components' },
-  { title: 'CLI 工程化', desc: '内置脚手架、热重载、代码检查、构建优化，将 Vue CLI 和 Vite 能力融为一体。', tag: 'toolchain' },
+  { title: 'CLI 工程化', desc: 'create-quasar 脚手架、热重载、代码检查、构建优化，并内置 @quasar/mcp 为 AI 助手提供离线文档与 API。', tag: 'toolchain' },
   { title: '主题系统', desc: '支持 Material Design 和 iOS 风格，Sass 变量深度定制，CSS 变量动态切换。', tag: 'theming' },
   { title: '暗色模式', desc: '内置 $q.dark API，一行代码切换明暗主题，与所有组件无缝协作。', tag: 'dark_mode' },
   { title: '响应式优先', desc: 'Flex Grid + 响应式断点，从手机到 4K 显示器一致体验。', tag: 'responsive' },
@@ -32,12 +32,15 @@ const comparison = [
   { feature: 'SSR', quasar: '内置', vue: '不支持', nuxt: '核心能力' },
   { feature: '暗色模式', quasar: '内置 API', vue: '手动实现', nuxt: '手动实现' },
   { feature: '构建工具', quasar: 'Vite', vue: 'Vite', nuxt: 'Nitro' },
+  { feature: 'AI Agent 文档', quasar: '@quasar/mcp 离线', vue: '无', nuxt: '需第三方' },
 ]
 
 const ecosystem = [
   { name: 'Vue 3', desc: '基于最新 Vue 3 Composition API' },
   { name: 'Vite', desc: '极速构建与 HMR' },
-  { name: 'Capacitor', desc: '移动应用运行时' },
+  { name: 'create-quasar', desc: '官方项目脚手架' },
+  { name: '@quasar/mcp', desc: 'AI 助手离线文档与 API' },
+  { name: 'Capacitor', desc: '移动应用运行时（支持 v9）' },
   { name: 'Electron', desc: '桌面应用运行时' },
   { name: 'Sass', desc: '深度主题定制' },
   { name: 'Pinia', desc: '状态管理' },
@@ -53,7 +56,7 @@ const ecosystem = [
           <!-- Left: 7 cols -->
           <div class="col-span-12 lg:col-span-7">
             <p class="eyebrow-accent mb-6 reveal" v-reveal>
-              [ quasar · v2 · vue_3 ]
+              [ quasar · v2.37 · vue_3 ]
             </p>
             <h1 class="text-[2.5rem] sm:text-[3.5rem] lg:text-[4.25rem] leading-[1.05] font-bold tracking-tighter text-[#f4f4f5] reveal" style="--i:1" v-reveal="1">
               以 Vue 之力<br/>
@@ -116,10 +119,9 @@ const ecosystem = [
                     <span class="terminal-dot" style="background:#27c93f"></span>
                     <span class="ml-2 mono text-[11px] text-[#71717a]">~ quasar dev</span>
                   </div>
-                  <pre v-pre class="p-4 text-[12px] leading-relaxed"><code><span style="color:#71717a">$</span> <span style="color:#e8b04e">npm i</span> @quasar/cli@latest
-<span style="color:#71717a">$</span> quasar create my-app
+                  <pre v-pre class="p-4 text-[12px] leading-relaxed"><code><span style="color:#71717a">$</span> <span style="color:#e8b04e">npm init</span> quasar@latest
 <span style="color:#71717a">$</span> <span style="color:#19a7a7">cd</span> my-app
-<span style="color:#71717a">$</span> quasar dev
+<span style="color:#71717a">$</span> npm run dev
 
 <span style="color:#27c93f">✓</span> App ready in <span style="color:#e8b04e">1.2s</span>
 <span style="color:#27c93f">✓</span> HMR active
@@ -141,12 +143,12 @@ const ecosystem = [
             <div class="mt-1 eyebrow">目标平台</div>
           </div>
           <div class="bg-[#0d0e11] p-6">
-            <div class="text-3xl font-bold text-[#f4f4f5] font-display">45K<span class="text-[#19a7a7]">★</span></div>
+            <div class="text-3xl font-bold text-[#f4f4f5] font-display">27K<span class="text-[#19a7a7]">★</span></div>
             <div class="mt-1 eyebrow">GitHub Star</div>
           </div>
           <div class="bg-[#0d0e11] p-6">
-            <div class="text-3xl font-bold text-[#f4f4f5] font-display">2KB</div>
-            <div class="mt-1 eyebrow">运行时 gz</div>
+            <div class="text-3xl font-bold text-[#f4f4f5] font-display">MIT</div>
+            <div class="mt-1 eyebrow">开源协议</div>
           </div>
         </div>
       </div>
@@ -196,8 +198,8 @@ const ecosystem = [
               三步启动
             </h2>
             <p class="text-sm text-[#a1a1aa] leading-relaxed">
-              安装 CLI、创建项目、启动开发服务器。不到一分钟，
-              你的第一个 Quasar 应用就会在浏览器中运行。
+              通过 create-quasar 创建项目、按需安装全局 CLI、启动开发服务器。
+              不到一分钟，你的第一个 Quasar 应用就会在浏览器中运行。
             </p>
             <RouterLink
               to="/quick-start"
@@ -212,23 +214,23 @@ const ecosystem = [
               <div class="flex items-start gap-4 p-4 rounded-md bg-[#16181d] border border-[#262932]">
                 <span class="mono text-xs text-[#19a7a7] mt-0.5 shrink-0">01</span>
                 <div class="flex-1">
-                  <div class="text-sm font-semibold text-[#f4f4f5] mb-1">安装 Quasar CLI</div>
-                  <pre v-pre class="mono text-[12px] text-[#a1a1aa]"><code>npm i -g @quasar/cli@latest</code></pre>
+                  <div class="text-sm font-semibold text-[#f4f4f5] mb-1">创建项目（create-quasar）</div>
+                  <pre v-pre class="mono text-[12px] text-[#a1a1aa]"><code>npm init quasar@latest</code></pre>
                 </div>
               </div>
               <div class="flex items-start gap-4 p-4 rounded-md bg-[#16181d] border border-[#262932]">
                 <span class="mono text-xs text-[#19a7a7] mt-0.5 shrink-0">02</span>
                 <div class="flex-1">
-                  <div class="text-sm font-semibold text-[#f4f4f5] mb-1">创建项目</div>
-                  <pre v-pre class="mono text-[12px] text-[#a1a1aa]"><code>quasar create my-app
-cd my-app</code></pre>
+                  <div class="text-sm font-semibold text-[#f4f4f5] mb-1">安装全局 CLI（可选）</div>
+                  <pre v-pre class="mono text-[12px] text-[#a1a1aa]"><code>npm i -g @quasar/cli@latest</code></pre>
                 </div>
               </div>
               <div class="flex items-start gap-4 p-4 rounded-md bg-[#16181d] border border-[#262932]">
                 <span class="mono text-xs text-[#19a7a7] mt-0.5 shrink-0">03</span>
                 <div class="flex-1">
                   <div class="text-sm font-semibold text-[#f4f4f5] mb-1">启动开发</div>
-                  <pre v-pre class="mono text-[12px] text-[#a1a1aa]"><code>quasar dev</code></pre>
+                  <pre v-pre class="mono text-[12px] text-[#a1a1aa]"><code>cd my-app
+npm run dev</code></pre>
                 </div>
               </div>
             </div>
@@ -287,13 +289,13 @@ cd my-app</code></pre>
           </h2>
         </div>
 
-        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-3">
           <div
             v-for="(e, i) in ecosystem"
             :key="e.name"
             class="p-5 rounded-md bg-[#16181d] border border-[#262932] hover:border-[#19a7a7]/40 transition-colors reveal"
-            :style="`--i:${i % 6}`"
-            v-reveal="i % 6"
+            :style="`--i:${i % 4}`"
+            v-reveal="i % 4"
           >
             <div class="text-sm font-bold text-[#f4f4f5] mb-1">{{ e.name }}</div>
             <div class="text-xs text-[#71717a]">{{ e.desc }}</div>
