@@ -182,10 +182,10 @@ const iconGenieFeatures = [
                 <span class="terminal-dot" style="background:#ff5f56"></span>
                 <span class="terminal-dot" style="background:#ffbd2e"></span>
                 <span class="terminal-dot" style="background:#27c93f"></span>
-                <span class="ml-2 mono text-[11px] text-[#71717a]">~ icon-genie</span>
+                <span class="ml-2 mono text-[11px] text-[#71717a]">~ icongenie</span>
               </div>
-              <pre v-pre class="p-4 text-[12px] leading-relaxed"><code><span style="color:#71717a">$</span> <span style="color:#e8b04e">npm i</span> -g @quasar/icon-genie
-<span style="color:#71717a">$</span> icon-genie generate \
+              <pre v-pre class="p-4 text-[12px] leading-relaxed"><code><span style="color:#71717a">$</span> <span style="color:#e8b04e">npm i</span> -g @quasar/icongenie
+<span style="color:#71717a">$</span> icongenie generate \
     --icon <span style="color:#a5d6ff">./icon-1024.png</span> \
     --quality <span style="color:#e8b04e">5</span>
 
@@ -216,13 +216,51 @@ const iconGenieFeatures = [
       </div>
     </section>
 
+    <!-- ─── AI AGENTS / MCP ─── -->
+    <section class="border-b border-[#262932]">
+      <div class="grid grid-cols-12 gap-8 max-w-[1400px] mx-auto px-6 py-20">
+        <div class="col-span-12 lg:col-span-5">
+          <p class="eyebrow-accent mb-3">[ 07 / ai_agents ]</p>
+          <h2 class="text-2xl font-bold tracking-tight text-[#f4f4f5] mb-4">@quasar/mcp</h2>
+          <p class="text-sm text-[#a1a1aa] leading-relaxed mb-6">
+            面向 AI 编程助手的 MCP 服务器。文档随 <code class="mono text-xs text-[#19a7a7]">quasar</code> 与 <code class="mono text-xs text-[#19a7a7]">@quasar/app-vite</code> 发布在 <code class="mono text-xs text-[#19a7a7]">dist/mcp</code>，组件 API 随 <code class="mono text-xs text-[#19a7a7]">dist/api</code> 发布，离线读取项目所安装版本的准确信息，无需回退到在线文档。
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-[11px] mono rounded bg-[#19a7a7]/10 text-[#19a7a7]">list_pages</span>
+            <span class="px-2.5 py-1 text-[11px] mono rounded bg-[#19a7a7]/10 text-[#19a7a7]">search_docs</span>
+            <span class="px-2.5 py-1 text-[11px] mono rounded bg-[#19a7a7]/10 text-[#19a7a7]">get_page</span>
+            <span class="px-2.5 py-1 text-[11px] mono rounded bg-[#19a7a7]/10 text-[#19a7a7]">list_api</span>
+            <span class="px-2.5 py-1 text-[11px] mono rounded bg-[#19a7a7]/10 text-[#19a7a7]">get_api</span>
+            <span class="px-2.5 py-1 text-[11px] mono rounded bg-[#19a7a7]/10 text-[#19a7a7]">check_updates</span>
+          </div>
+        </div>
+        <div class="col-span-12 lg:col-span-7">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="terminal-dot" style="background:#ff5f56"></span>
+              <span class="terminal-dot" style="background:#ffbd2e"></span>
+              <span class="terminal-dot" style="background:#27c93f"></span>
+              <span class="ml-2 mono text-[11px] text-[#71717a]">~ claude mcp add</span>
+            </div>
+            <pre v-pre class="p-4 text-[12px] leading-relaxed"><code><span style="color:#71717a">$</span> claude mcp add quasar -- npx -y --fetch-retries=0 @quasar/mcp@latest
+
+<span style="color:#27c93f">✓</span> Added MCP server <span style="color:#19a7a7">quasar</span>
+<span style="color:#71717a">  Docs &amp; API served offline from project node_modules</span></code></pre>
+          </div>
+          <p class="mt-3 text-xs text-[#71717a]">
+            Windows 原生环境需通过 <code class="mono text-[#a1a1aa]">cmd /c npx ...</code> 启动；也可写入 <code class="mono text-[#a1a1aa]">.mcp.json</code> 供 Cursor、VS Code 等客户端共用。
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- ─── COMMUNITY CTA ─── -->
     <section>
       <div class="max-w-[1400px] mx-auto px-6 py-20">
         <div class="flex flex-col md:flex-row items-center justify-between gap-6 p-8 rounded-lg bg-[#16181d] border border-[#262932]">
           <div>
             <h2 class="text-2xl font-bold tracking-tight text-[#f4f4f5] mb-2">加入社区</h2>
-            <p class="text-sm text-[#a1a1aa]">Discord 数万开发者，GitHub 45K+ Star，论坛活跃讨论。</p>
+            <p class="text-sm text-[#a1a1aa]">Discord 数万开发者，GitHub 27K+ Star，论坛活跃讨论。</p>
           </div>
           <div class="flex flex-wrap gap-3">
             <a
